@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T00:22:12.287Z",
+  "updatedAt": "2026-11-30T01:12:59.499Z",
   "sourceUrl": "https://www.hama-sushi.co.jp/menu/",
-  "itemCount": 337,
+  "itemCount": 336,
   "categories": [
     "nigiri",
     "gunkan",
@@ -2075,16 +2075,6 @@
       "note": "※お持ち帰り不可",
       "takeoutUnavailable": true,
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/side/pho_maguro_nanban.png"
-    },
-    {
-      "id": "ecabd3996ec8",
-      "name": "なんこつのから揚げ",
-      "price": 319,
-      "category": "fried",
-      "region": "全国",
-      "note": null,
-      "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/side/pho_nankotsu_karaage.png"
     },
     {
       "id": "47949f212473",
