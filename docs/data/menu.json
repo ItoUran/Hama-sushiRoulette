@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T01:12:59.499Z",
+  "updatedAt": "2026-12-01T08:54:21.080Z",
   "sourceUrl": "https://www.hama-sushi.co.jp/menu/",
-  "itemCount": 336,
+  "itemCount": 330,
   "categories": [
     "nigiri",
     "gunkan",
@@ -37,34 +37,34 @@
   ],
   "items": [
     {
-      "id": "602a3fe06edc",
-      "name": "あぶらがれい",
+      "id": "d7bd3c1c93e6",
+      "name": "厳選まぐろ中とろ",
       "price": 110,
       "category": "nigiri",
       "region": "全国",
       "note": null,
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/abura_garei.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/gensen_maguro_chutoro_fair.png"
     },
     {
-      "id": "dacd2843b53b",
-      "name": "炙りあぶらがれいゆず塩",
+      "id": "b91ae90cfa74",
+      "name": "炙り厳選まぐろ中とろゆず塩",
       "price": 110,
       "category": "nigiri",
       "region": "全国",
       "note": null,
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/aburi_abura_garei.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/gensen_maguro_chutoro_yuzushio_fair.png"
     },
     {
-      "id": "d577d6b28a12",
-      "name": "国産まいたけの天ぷら握り",
+      "id": "d7f9c49049e9",
+      "name": "鴨つくね軍艦",
       "price": 110,
-      "category": "nigiri",
+      "category": "gunkan",
       "region": "全国",
       "note": null,
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/kokusan_maitake_no_tempura_nigiri.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/kamo_tsukune_gunkan.png"
     },
     {
       "id": "4827450e7557",
@@ -97,154 +97,84 @@
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/hiroshimakensan_kaki_gly_tsutsumi_notlemon_okonomi.png"
     },
     {
-      "id": "96fe74d543c9",
-      "name": "北海道噴火湾産大粒ほたて",
+      "id": "ef2dd0cae901",
+      "name": "国産真ふぐ",
       "price": 176,
       "category": "nigiri",
       "region": "全国",
       "note": null,
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/hokkaido_hunkawansan_ootsubu_hotate.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/kokusan_mahugu.png"
     },
     {
-      "id": "27fd6eeaca69",
-      "name": "炙り北海道噴火湾産大粒ほたて焦がし醤油",
+      "id": "3f55843fefb7",
+      "name": "国産真ふぐの天ぷら握り",
       "price": 176,
       "category": "nigiri",
       "region": "全国",
       "note": null,
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/aburi_hokkaido_hunkawansan_ootsubu_hotate_kogashijoyu.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/kokusan_hugu_no_tempura_nigiri.png"
     },
     {
-      "id": "028ac4a82558",
-      "name": "北海道産さんま",
+      "id": "5b8a9b2e06c2",
+      "name": "いぶりがっこクリームチーズ軍艦",
       "price": 176,
-      "category": "nigiri",
+      "category": "gunkan",
       "region": "全国",
       "note": null,
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/hokkaidousan_sanma.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/iburigakko_cream_cheese_gunkan.png"
     },
     {
-      "id": "ca87f5560bd2",
-      "name": "炙り北海道産さんま塩レモン",
+      "id": "13b92cd8b651",
+      "name": "北海道水揚げ大切り青そい",
       "price": 176,
       "category": "nigiri",
       "region": "全国",
-      "note": null,
+      "note": "※東北の店舗のみ販売いたします。",
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/aburi_hokkaidousan_sanma_shio_lemon.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/hokkaidousan_mizuage_oogirisoi.png"
     },
     {
-      "id": "5f715d2ccf10",
-      "name": "えび天握りシャキシャキ葱チリソース",
+      "id": "0768ebc01116",
+      "name": "炙り北海道水揚げ大切り青そい",
       "price": 176,
       "category": "nigiri",
       "region": "全国",
-      "note": "※お持ち帰り不可",
-      "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/ebiten_shakishaki_negi_chiri_sauce.png"
-    },
-    {
-      "id": "bf625cac69cb",
-      "name": "いか天握りシャキシャキ葱チリソース",
-      "price": 176,
-      "category": "nigiri",
-      "region": "全国",
-      "note": "※お持ち帰り不可",
-      "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/ikaten_shakishaki_negi_chiri_sauce.png"
-    },
-    {
-      "id": "d7bd3c1c93e6",
-      "name": "厳選まぐろ中とろ",
-      "price": 176,
-      "category": "nigiri",
-      "region": "全国",
-      "note": null,
+      "note": "※東北の店舗のみ販売いたします。",
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/gensen_maguro_chutoro_fair.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/aburi_hokkaidousan_mizuage_oogirisoi.png"
     },
     {
-      "id": "b91ae90cfa74",
-      "name": "炙り厳選まぐろ中とろゆず塩",
-      "price": 176,
-      "category": "nigiri",
-      "region": "全国",
-      "note": null,
-      "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/gensen_maguro_chutoro_yuzushio_fair.png"
-    },
-    {
-      "id": "48b331100d45",
-      "name": "特製漬け中とろ",
-      "price": 176,
-      "category": "nigiri",
-      "region": "全国",
-      "note": null,
-      "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/tokusei_duke_chutoro.png"
-    },
-    {
-      "id": "c2775380d804",
-      "name": "炙り大切りのどぐろ",
+      "id": "8df95ff2d0fc",
+      "name": "真鱈白子軍艦（ぽん酢ジュレのせ）",
       "price": 231,
-      "category": "nigiri",
+      "category": "gunkan",
       "region": "全国",
-      "note": "※お持ち帰り不可",
-      "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/aburi_oogiri_nodoguro.png"
+      "note": null,
+      "takeoutUnavailable": false,
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/madara_shirako_gunkan.png"
     },
     {
-      "id": "f6f04162238e",
-      "name": "大えびフライ握り",
-      "price": 319,
+      "id": "480f947705cf",
+      "name": "中とろ三種盛り",
+      "price": 290,
       "category": "nigiri",
       "region": "全国",
-      "note": "※お持ち帰り不可",
-      "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/ooebifry.png"
+      "note": null,
+      "takeoutUnavailable": false,
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/chutoro_sanshu_mori_fair_saratsuki.png"
     },
     {
-      "id": "71a3709b4b86",
-      "name": "大えびフライ握り（タルタルソース）",
-      "price": 319,
-      "category": "nigiri",
-      "region": "全国",
-      "note": "※お持ち帰り不可",
-      "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/ooebifry_nigiri_tarutaru_sauce.png"
-    },
-    {
-      "id": "cbc28bcef1fb",
-      "name": "大えびフライ握り（お好みソース）",
-      "price": 319,
-      "category": "nigiri",
-      "region": "全国",
-      "note": "※お持ち帰り不可",
-      "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/ooebifry_nigiri_okonomi_sauce.png"
-    },
-    {
-      "id": "e25c4e7cc3fb",
-      "name": "重ね厳選まぐろ中とろ",
+      "id": "f6d34ef7efed",
+      "name": "柴山港・浜坂港水揚げ甘えび",
       "price": 319,
       "category": "nigiri",
       "region": "全国",
       "note": null,
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/kasane_gensen_maguro_chutoro.png"
-    },
-    {
-      "id": "e125da2be38e",
-      "name": "炙り重ね厳選まぐろ中とろゆず塩",
-      "price": 319,
-      "category": "nigiri",
-      "region": "全国",
-      "note": null,
-      "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/kasane_gensen_maguro_chutoro_yuzushio.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/shibayamakou_hamasakakou_mizuage_amaebi.png"
     },
     {
       "id": "6af3007bd971",
@@ -297,14 +227,24 @@
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/tokusei_karamiso_tantanmen.png"
     },
     {
-      "id": "f9f1b939eac8",
-      "name": "五目中華茶碗蒸し",
-      "price": 319,
-      "category": "nigiri",
+      "id": "5664e7cfb3ff",
+      "name": "鴨うどんつくね入り",
+      "price": 473,
+      "category": "noodle",
       "region": "全国",
-      "note": "※お持ち帰り不可※具材は生地の中に入っております。※中にえびが入っております。",
+      "note": "※お持ち帰り不可",
       "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/gomokuchuka_chawanmushi.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/kamoudon_tsukune_iri.png"
+    },
+    {
+      "id": "78a5b9ab7ee2",
+      "name": "鴨そばつくね入り",
+      "price": 473,
+      "category": "noodle",
+      "region": "全国",
+      "note": "※お持ち帰り不可",
+      "takeoutUnavailable": true,
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/kamosoba_tsukune_iri.png"
     },
     {
       "id": "5736ea758d3b",
@@ -327,24 +267,34 @@
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/hiroshimakensan_kaki_no_kakifurai_sanko_okonomisauce.png"
     },
     {
-      "id": "9bbebe26576f",
-      "name": "おつまみチーズ餃子",
-      "price": 297,
-      "category": "nigiri",
+      "id": "673709f98884",
+      "name": "たっぷり穴子とクリームチーズの湯葉巻き",
+      "price": 319,
+      "category": "maki",
       "region": "全国",
-      "note": "※お持ち帰り不可",
+      "note": "※お持ち帰り不可※甘だれは小袋で提供いたします。",
       "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/otsumani_cheese_gyoza.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/tappurianago_to_cream_cheese_no_yubamaki.png"
     },
     {
-      "id": "bf046f9702a3",
-      "name": "おつまみチーズ餃子メープルソースがけ",
+      "id": "f82b51406bf2",
+      "name": "いかとんびの唐揚げ",
       "price": 297,
+      "category": "fried",
+      "region": "全国",
+      "note": null,
+      "takeoutUnavailable": false,
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/ikatonbi_no_karaage.png"
+    },
+    {
+      "id": "41384c955ce0",
+      "name": "濃厚チョコレートパルフェ～とろ生食感～",
+      "price": 473,
       "category": "nigiri",
       "region": "全国",
-      "note": "※お持ち帰り不可",
+      "note": "※お持ち帰り不可※別添えのチョコソースをかけてお召し上がりください。",
       "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/otsumani_cheese_gyoza_maple_saucegake.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/noukouchocolate_parfait_toronamashokkan.png"
     },
     {
       "id": "eae79db0c044",
@@ -367,14 +317,14 @@
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/tiramisu_mont_blanc.png"
     },
     {
-      "id": "cb1ae59d0caf",
-      "name": "純米酒 晴雲",
-      "price": 924,
+      "id": "ac48820fcb9e",
+      "name": "あだたら吟醸 奥の松",
+      "price": 935,
       "category": "nigiri",
       "region": "全国",
       "note": "※お持ち帰り不可",
       "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/junmaishu_seiun.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/fair/adataraginjou_okunomatsu.png"
     },
     {
       "id": "ee71738e4d60",
@@ -1297,24 +1247,24 @@
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/pho_z_tennenakaebi_rare_stake.png"
     },
     {
-      "id": "a770028d0c06",
-      "name": "活〆はまち",
+      "id": "8ef1b6897ae4",
+      "name": "活〆ぶり",
       "price": 176,
       "category": "nigiri",
       "region": "全国",
       "note": null,
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/katsu_shime_hamachi.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/katsu_shime_buri.png"
     },
     {
-      "id": "c2ce2eedc71b",
-      "name": "炙りはまちゆず塩",
+      "id": "da0f662ef9da",
+      "name": "炙りぶりゆず塩",
       "price": 176,
       "category": "nigiri",
       "region": "全国",
       "note": null,
       "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/aburi_hamachi_yuzu-sio.png"
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/aburi_buri_yuzushio.png"
     },
     {
       "id": "ce618a5ecd60",
@@ -1787,16 +1737,6 @@
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/pho_raresteak_sanshu_torobincho_salmon_akaika.png"
     },
     {
-      "id": "da9d5ee8624f",
-      "name": "とろ三種盛り中とろ・とろびんちょう・大とろサーモン",
-      "price": 319,
-      "category": "nigiri",
-      "region": "全国",
-      "note": null,
-      "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/pho_torosanshu_chutoro_torobincho_otorosalmon.png"
-    },
-    {
       "id": "99852b072199",
       "name": "とろネバ三種盛りまぐろたたき軍艦・納豆・いかオクラ",
       "price": 176,
@@ -1815,26 +1755,6 @@
       "note": null,
       "takeoutUnavailable": false,
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/pho_salad3shu.png"
-    },
-    {
-      "id": "c0c35c859715",
-      "name": "厳選まぐろ中とろ食べ比べ（中とろ・炙りゆず塩）",
-      "price": 319,
-      "category": "nigiri",
-      "region": "全国",
-      "note": null,
-      "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/pho_gensen_maguro_tyutoro_tabekurabe_aburi-yuzu-sio.png"
-    },
-    {
-      "id": "7dba7ab930ca",
-      "name": "厳選まぐろ中とろ食べ比べ（中とろ・レアステーキ）",
-      "price": 319,
-      "category": "nigiri",
-      "region": "全国",
-      "note": null,
-      "takeoutUnavailable": false,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/nigiri/pho_gensen_maguro_tyutoro_tabekurabe_rare-stake.png"
     },
     {
       "id": "8e9a2ac52206",
@@ -2375,16 +2295,6 @@
       "note": "※お持ち帰り不可",
       "takeoutUnavailable": true,
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/dessert/pho_coffee_jelly.png"
-    },
-    {
-      "id": "a2150a565dcf",
-      "name": "チョコとバニラのはまパルフェ",
-      "price": 429,
-      "category": "dessert",
-      "region": "全国",
-      "note": "※お持ち帰り不可※別添えのチョコシロップをかけてお召し上がりください。",
-      "takeoutUnavailable": true,
-      "image": "https://www.hama-sushi.co.jp/assets/menu/img/dessert/pho_choco_to_vanilla_no_hama_parfait.png"
     },
     {
       "id": "c5309d97cb95",
@@ -3005,6 +2915,36 @@
       "note": null,
       "takeoutUnavailable": false,
       "image": "https://www.hama-sushi.co.jp/assets/menu/img/local/maika_yuzu-sio.png"
+    },
+    {
+      "id": "7da6d2700c48",
+      "name": "大えびフライ握り",
+      "price": 319,
+      "category": "nigiri",
+      "region": "東海",
+      "note": "※お持ち帰り不可",
+      "takeoutUnavailable": true,
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/local/pho_ebi_fried@2x.png"
+    },
+    {
+      "id": "30dbcf6167fa",
+      "name": "大えびフライ握り（タルタルソース）",
+      "price": 319,
+      "category": "nigiri",
+      "region": "東海",
+      "note": "※お持ち帰り不可",
+      "takeoutUnavailable": true,
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/local/pho_ebi_fried_tartar@2x.png"
+    },
+    {
+      "id": "270ead4da623",
+      "name": "大えびフライ握り（お好みソース）",
+      "price": 319,
+      "category": "nigiri",
+      "region": "東海",
+      "note": "※お持ち帰り不可",
+      "takeoutUnavailable": true,
+      "image": "https://www.hama-sushi.co.jp/assets/menu/img/local/pho_ebi_fried_sauce@2x.png"
     },
     {
       "id": "fcf322ffb961",
